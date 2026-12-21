@@ -1,4 +1,5 @@
 O Pix chegou para todo mundo?
+
 Um mapa da inclusão financeira na região de Bauru
 Projeto de Business Intelligence que analisa, com dados públicos, se o Pix democratizou os pagamentos nos 19 municípios da Região Geográfica Imediata de Bauru (SP) — ou se as cidades menores continuam para trás.
 Status: em construção (início em dezembro de 2026)
