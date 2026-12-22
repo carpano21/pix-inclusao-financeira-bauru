@@ -1,11 +1,16 @@
 O Pix chegou para todo mundo?
+
 Um mapa da inclusão financeira na região de Bauru
 Projeto de Business Intelligence que analisa, com dados públicos, se o Pix democratizou os pagamentos nos 19 municípios da Região Geográfica Imediata de Bauru (SP) — ou se as cidades menores continuam para trás.
+
 Status: em construção (início em dezembro de 2026)
+
 A pergunta
 O Pix é o meio de pagamento mais usado do Brasil. Mas ele chegou com a mesma força em Bauru e em Borebi? Em Lençóis Paulista e em Balbinos? Este projeto cruza dados do Banco Central e do IBGE para responder, município a município, onde a inclusão financeira digital avançou e onde ela ainda não chegou.
 Fontes de dados (100% públicas)
+
 Fonte
+
 O que fornece
 Banco Central — Estatísticas do Pix
 Transações Pix por município, mês a mês, por pessoa física e jurídica
